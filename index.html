@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Okriva — Software studio</title>
+<meta name="description" content="أوكريفا استوديو تطوير برمجيات. نبني تطبيقات Flutter، ومواقع حديثة، ومنيوهات إلكترونية، وأنظمة نقاط بيع تعمل بدون إنترنت.">
+<meta name="theme-color" content="#0B1220">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://okriva-v2.surge.sh/">
+<meta property="og:title" content="Okriva — Software studio">
+<meta property="og:description" content="تطبيقات Flutter، مواقع حديثة، منيوهات إلكترونية، وأنظمة نقاط بيع. من أول الشاشة إلى آخر تقرير.">
+<meta property="og:image" content="https://okriva-v2.surge.sh/assets/mark-white.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Cairo:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<noscript><style>.word,.reveal,.reveal-img,.big-line .w,.contact-big .w{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+<div class="intro" aria-hidden="true">
+  <div class="intro__half"></div>
+  <div class="intro__half"></div>
+  <div class="intro__mark intro__mark--logo"></div>
+</div>
+<div class="grain" aria-hidden="true"></div>
+<div class="glow" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"><span></span></div>
+
+<header class="topbar" id="top">
+  <i class="nav-plate" aria-hidden="true"></i>
+  <a class="mark" href="#hero" aria-label="Okriva">
+    <span class="mark-logo" aria-hidden="true"></span>
+    <span class="mark-name">Okriva</span>
+    <span class="mark-sub" data-en="Software studio">استوديو برمجيات</span>
+  </a>
+  <nav class="nav" id="nav">
+    <a href="#services"><b>01</b> <span data-en="Services">الخدمات</span></a>
+    <a href="#process"><b>02</b> <span data-en="Process">إزاي بنشتغل</span></a>
+    <a href="#work"><b>03</b> <span data-en="Work">أعمالنا</span></a>
+    <a href="#menus"><b>04</b> <span data-en="Menus">المنيوهات</span></a>
+    <a href="#pos"><b>05</b> <span data-en="POS">نقاط البيع</span></a>
+    <a href="#reviews"><b>06</b> <span data-en="Reviews">آراء العملاء</span></a>
+    <a href="#contact"><b>07</b> <span data-en="Contact">تواصل</span></a>
+  </nav>
+  <div class="controls">
+    <button class="lang" id="langBtn" type="button" aria-label="تبديل اللغة">
+      <span class="on">AR</span><span>EN</span>
+    </button>
+    <div class="themes" role="group" aria-label="المظهر">
+      <button type="button" data-theme-set="system" aria-label="حسب الجهاز" title="حسب الجهاز">◐</button>
+      <button type="button" data-theme-set="dark" aria-label="داكن" title="داكن">☾</button>
+      <button type="button" data-theme-set="light" aria-label="فاتح" title="فاتح">☀</button>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="القائمة"><i></i><i></i></button>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-light" aria-hidden="true"><i></i><i></i><i></i></div>
+
+    <p class="hero-status">
+      <span class="dot-live" aria-hidden="true"></span>
+      <span data-en="Software development studio · Banha, Egypt · working with clients everywhere">استوديو تطوير برمجيات · بنها، مصر · نعمل مع عملاء في كل مكان</span>
+    </p>
+
+    <h1 class="hero-name hero-name--brand" aria-label="Okriva">
+      <span class="hero-word">Okr</span><span class="hero-word">iva</span>
+    </h1>
+
+    <div class="hero-figure">
+      <div class="hero-person">
+        <div class="hero-mark" role="img" aria-label="Okriva"></div>
+      </div>
+    </div>
+
+    <div class="hero-side hero-side--start hero-in" style="--at:.42s">
+      <p class="hero-role"><span data-en="Software studio">استوديو برمجيات</span> <em>×</em> <span data-en="systems that keep working">أنظمة تعمل ولا تتوقف</span></p>
+      <p class="hero-intro" data-en="We are the Okriva team. We design and build Flutter apps, modern websites, electronic menus and point-of-sale systems, from the first screen to the last report. We work with restaurants, cafés, stores and pharmacies, and we hand over a system that runs in normal conditions and when the connection drops.">
+        نحن فريق Okriva. نصمّم ونبني تطبيقات Flutter، ومواقع حديثة، ومنيوهات إلكترونية، وأنظمة نقاط بيع، من أول شاشة إلى آخر تقرير. نعمل مع المطاعم والكافيهات والمتاجر والصيدليات، ونسلّم نظامًا يعمل في الظروف العادية وعند انقطاع الاتصال.
+      </p>
+    </div>
+
+    <div class="hero-side hero-side--end hero-in" style="--at:.5s">
+      <a class="cta" href="#contact">
+        <span data-en="Start a project">ابدأ مشروعًا</span>
+        <i class="cta-icon" aria-hidden="true">↓</i>
+      </a>
+      <ul class="hero-links">
+        <li><a class="line" href="https://wa.me/201555403974?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A3%D9%88%D9%83%D8%B1%D9%8A%D9%81%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9" target="_blank" rel="noopener"><span data-en="WhatsApp">واتساب</span> <i>↗</i></a></li>
+        <li><a class="line" href="mailto:Mohamedahmed1422001@gmail.com"><span data-en="Email">البريد</span> <i>↗</i></a></li>
+        <li><a class="line" href="https://github.com/Mohamed-Elrefaey" target="_blank" rel="noopener">GitHub <i>↗</i></a></li>
+        <li><a class="line" href="#work"><span data-en="See the work">شاهد أعمالنا</span> <i>↗</i></a></li>
+      </ul>
+    </div>
+
+    <ul class="hero-meta reveal">
+      <li><b>8</b><span data-en="live e-menus">منيو إلكتروني يعمل</span></li>
+      <li><b>4</b><span data-en="POS systems">أنظمة نقاط بيع</span></li>
+      <li><b>2019</b><span data-en="building since">نبني منذ</span></li>
+      <li><b>100%</b><span data-en="of our POS runs offline">نقاط البيع تعمل بدون إنترنت</span></li>
+    </ul>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>FLUTTER</span><i>✳</i><span>DART</span><i>✳</i><span>FIREBASE</span><i>✳</i><span>REST</span><i>✳</i><span>SQLITE</span><i>✳</i><span>BLOC</span><i>✳</i><span>POS SYSTEMS</span><i>✳</i><span>E-COMMERCE</span><i>✳</i><span>E-MENUS</span><i>✳</i><span>WINDOWS</span><i>✳</i><span>WEB</span><i>✳</i>
+      <span>FLUTTER</span><i>✳</i><span>DART</span><i>✳</i><span>FIREBASE</span><i>✳</i><span>REST</span><i>✳</i><span>SQLITE</span><i>✳</i><span>BLOC</span><i>✳</i><span>POS SYSTEMS</span><i>✳</i><span>E-COMMERCE</span><i>✳</i><span>E-MENUS</span><i>✳</i><span>WINDOWS</span><i>✳</i><span>WEB</span><i>✳</i>
+    </div>
+  </div>
+
+  <!-- 01 SERVICES -->
+  <section class="sec" id="services">
+    <div class="sec-head">
+      <span class="sec-num reveal">01</span>
+      <h2 class="sec-title mask" data-split-ar data-en="What we build">ما نبنيه</h2>
+      <p class="sec-sub reveal" data-en="Five kinds of products, one standard: it ships, it runs, and it stays running.">
+        خمسة أنواع من المنتجات، بمعيار واحد: تُسلَّم، وتعمل، وتظل تعمل.
+      </p>
+    </div>
+    <div class="more-grid svc-grid">
+      <article class="more reveal">
+
+        <div class="more-body">
+          <span class="more-k">01 · Flutter</span>
+          <h3 data-en="Mobile apps">تطبيقات الموبايل</h3>
+          <p data-en="Android and iOS apps from one codebase: onboarding, accounts, offline data and store-ready builds.">تطبيقات أندرويد وiOS من كود واحد: تسجيل الدخول، الحسابات، بيانات تعمل بدون إنترنت، ونسخ جاهزة للنشر.</p>
+        </div>
+      </article>
+      <article class="more reveal">
+
+        <div class="more-body">
+          <span class="more-k">02 · Web</span>
+          <h3 data-en="Modern websites">مواقع حديثة</h3>
+          <p data-en="Fast, responsive sites with an Arabic-first interface, built to be read on a phone and trusted on a desktop.">مواقع سريعة ومتوافقة مع كل الشاشات، بواجهة عربية أولًا، تُقرأ على الموبايل وتُصدَّق على المكتب.</p>
+        </div>
+      </article>
+      <article class="more reveal">
+
+        <div class="more-body">
+          <span class="more-k">03 · Commerce</span>
+          <h3 data-en="Online stores">متاجر إلكترونية</h3>
+          <p data-en="Catalogues, categories, offers, a cart and a checkout flow, with the dashboard behind them.">كتالوج وأقسام وعروض وسلة ومسار شراء كامل، مع لوحة تحكم تديرها من خلفها.</p>
+        </div>
+      </article>
+      <article class="more reveal">
+
+        <div class="more-body">
+          <span class="more-k">04 · Menus</span>
+          <h3 data-en="Electronic menus">منيوهات إلكترونية</h3>
+          <p data-en="A menu a customer opens from a QR code, loads in a second and reads without installing anything.">منيو يفتحه العميل من رمز QR، يُحمَّل في ثانية ويُقرأ دون تثبيت أي تطبيق.</p>
+        </div>
+      </article>
+      <article class="more reveal">
+
+        <div class="more-body">
+          <span class="more-k">05 · POS</span>
+          <h3 data-en="Point of sale">أنظمة نقاط بيع</h3>
+          <p data-en="Supermarket, pharmacy, restaurant, café and coffee-store systems: barcode, shifts, invoices, reports and thermal printing.">أنظمة سوبر ماركت وصيدلية ومطعم وكافيه ومخزن قهوة: باركود، ورديات، فواتير، تقارير، وطباعة حرارية.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 02 PROCESS -->
+  <section class="sec" id="process">
+    <div class="sec-head">
+      <span class="sec-num reveal">02</span>
+      <h2 class="sec-title mask" data-split-ar data-en="How we work">إزاي بنشتغل</h2>
+      <p class="sec-sub reveal" data-en="Four steps, no surprises: you see the design before the code, and working software every week.">
+        أربع خطوات واضحة: تشوف التصميم قبل الكود، وشغل شغّال كل أسبوع.
+      </p>
+    </div>
+    <div class="steps">
+      <article class="step reveal">
+        <span class="step-n">01</span>
+        <h3 data-en="We listen and scope">نسمع ونحدّد</h3>
+        <p data-en="A short call about what you need, the budget and the timing, and the scope comes back to you in writing.">مكالمة قصيرة نعرف فيها المطلوب والميزانية والميعاد، وترجعلك كتابة بالمطلوب بالظبط.</p>
+      </article>
+      <article class="step reveal">
+        <span class="step-n">02</span>
+        <h3 data-en="We design first">نصمّم قبل الكود</h3>
+        <p data-en="Screens or a page you can open and click before a single line of code, and we change it with you until it is right.">شاشات أو صفحة تفتحها وتضغط عليها قبل أي سطر كود، ونعدّلها معاك لحد ما تظبط.</p>
+      </article>
+      <article class="step reveal">
+        <span class="step-n">03</span>
+        <h3 data-en="We build in stages">نبني على مراحل</h3>
+        <p data-en="Every week you get something working you can try yourself, not a report about progress.">كل أسبوع بتاخد حاجة شغّالة تجربها بنفسك، مش تقرير عن التقدّم.</p>
+      </article>
+      <article class="step reveal">
+        <span class="step-n">04</span>
+        <h3 data-en="We hand over and support">نسلّم وندعم</h3>
+        <p data-en="We publish it on the server or install it on your machine, train whoever will use it, and stay on for fixes after delivery.">بنرفعه على السيرفر أو نثبّته على جهازك، وندرّب اللي هيستخدمه، وبنفضل معاك بعد التسليم في الإصلاحات.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 03 WORK -->
+  <section class="sec" id="work">
+    <div class="sec-head">
+      <span class="sec-num reveal">03</span>
+      <h2 class="sec-title mask" data-split-ar data-en="Selected work">أعمال مختارة</h2>
+      <p class="sec-sub reveal" data-en="Products we designed and built. Most of them are live, so you can open and try them.">
+        منتجات صمّمناها وبنيناها. أغلبها يعمل على الإنترنت، ويمكنك فتحه وتجربته.
+      </p>
+    </div>
+
+    <div class="stack">
+
+      <article class="proj reveal" style="--i:0">
+        <div class="proj-body">
+          <div class="proj-top">
+            <span class="proj-idx">01 / 03</span>
+            <span class="proj-kind" data-en="Online store · Web">متجر إلكتروني · ويب</span>
+          </div>
+          <h3 class="proj-title">MEI Cosmetics</h3>
+          <p class="proj-desc" data-en="A skincare and body-care storefront on the web, built in Flutter with Firebase behind it: categories, offers, product pages and a full checkout flow.">
+            متجر عناية بالبشرة والجسم على الويب، مبني بـ Flutter وعلى Firebase: أقسام، وعروض، وصفحات منتجات، ومسار شراء كامل.
+          </p>
+          <ul class="tags"><li>Flutter Web</li><li>Firebase</li><li>E-commerce</li><li>RTL</li></ul>
+          <div class="proj-links">
+            <a class="link-btn" href="https://mei-cosmetics.web.app" target="_blank" rel="noopener"><span data-en="Visit the store">زيارة المتجر</span> <i>↗</i></a>
+          </div>
+        </div>
+        <div class="proj-shot">
+          <figure class="frame">
+            <div class="frame-bar"><i></i><i></i><i></i><span>mei-cosmetics.web.app</span></div>
+            <img src="assets/mei.jpg" alt="MEI Cosmetics storefront" loading="lazy" width="1440" height="900">
+          </figure>
+        </div>
+      </article>
+
+      <article class="proj reveal" style="--i:1">
+        <div class="proj-body">
+          <div class="proj-top">
+            <span class="proj-idx">02 / 03</span>
+            <span class="proj-kind" data-en="Mobile app · Flutter">تطبيق موبايل · Flutter</span>
+          </div>
+          <h3 class="proj-title">Shopping App</h3>
+          <p class="proj-desc" data-en="A fashion shopping app built in Flutter: onboarding, sign up and login, a four-digit OTP password reset, and a four-tab bottom bar.">
+            تطبيق تسوق أزياء بـ Flutter: شاشة تعريف، وتسجيل ودخول، وإنشاء حساب، واستعادة كلمة المرور برمز OTP، وشريط سفلي بأربعة أقسام.
+          </p>
+          <ul class="tags"><li>Flutter</li><li>UI/UX</li><li>Figma</li><li>E-commerce</li></ul>
+        </div>
+        <div class="proj-shot">
+          <div class="phones">
+            <figure class="phone"><img src="assets/shop-on1.png" alt="شاشة تعريف Discover Trends" loading="lazy" width="267" height="578"></figure>
+            <figure class="phone"><img src="assets/shop-signup.png" alt="شاشة إنشاء حساب جديد" loading="lazy" width="267" height="578"></figure>
+            <figure class="phone"><img src="assets/shop-hello.png" alt="شاشة الترحيب Hello! للتسجيل والدخول" loading="lazy" width="267" height="578"></figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj reveal" style="--i:2">
+        <div class="proj-body">
+          <div class="proj-top">
+            <span class="proj-idx">03 / 03</span>
+            <span class="proj-kind" data-en="Android app · Installments">تطبيق أندرويد · أقساط</span>
+          </div>
+          <h3 class="proj-title" data-en="Ehsab Qestak">احسب قسطك</h3>
+          <p class="proj-desc qestak-desc" data-en="Android app for instalments: enter the amount, down payment and interest, and it returns the instalment and a full payment schedule, saved under the customer's name.">
+            تطبيق أندرويد لحساب الأقساط: تدخل المبلغ والمقدم والفائدة، ويطلّع القسط وجدول سداد كامل شهر بشهر، ويحفظ كل عملية باسم الزبون.
+          </p>
+          <ul class="tags"><li>Android</li><li>Arabic RTL</li><li>Fintech</li></ul>
+        </div>
+        <div class="proj-shot">
+          <div class="phones qestak-phones">
+            <figure class="phone"><img src="assets/qestak-input.png" alt="شاشة إدخال بيانات القسط في تطبيق احسب قسطك" loading="lazy" width="420" height="1097"></figure>
+            <figure class="phone"><img src="assets/qestak-details.png" alt="شاشة التفاصيل المالية في تطبيق احسب قسطك" loading="lazy" width="420" height="1097"></figure>
+            <figure class="phone"><img src="assets/qestak-schedule.png" alt="شاشة جدول السداد في تطبيق احسب قسطك" loading="lazy" width="420" height="1097"></figure>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 04 MENUS -->
+  <section class="sec" id="menus">
+    <div class="sec-head">
+      <span class="sec-num reveal">04</span>
+      <h2 class="sec-title mask" data-split-ar data-en="Live menus">منيوهات تعمل الآن</h2>
+      <p class="sec-sub reveal" data-en="Every menu below opens on the internet and can be read from a phone. These are models and selected works.">
+        كل منيو بالأسفل يعمل على الإنترنت ويُقرأ من الموبايل. هذه نماذج وأعمال مختارة.
+      </p>
+    </div>
+<div class="mwrap">
+      <div class="mrail" id="mrail">
+      <a class="mcard reveal" href="https://hr-menu-v2.surge.sh/" target="_blank" rel="noopener">
+        <span class="mthumb"><img src="assets/menus/hr-restaurant-cafe-menu.jpg" alt="منيو HR رستورانت آند كافيه" loading="lazy" width="780" height="1040"></span>
+        <span class="mrow"><span class="mname">HR رستورانت آند كافيه</span><span class="mgo">↗</span></span>
+      </a>
+      <a class="mcard reveal" href="https://bistro-lounge-v3.surge.sh/" target="_blank" rel="noopener">
+        <span class="mthumb"><img src="assets/menus/bistro-lounge-v3.jpg" alt="منيو بيسترو لاونج" loading="lazy" width="780" height="1040"></span>
+        <span class="mrow"><span class="mname">بيسترو لاونج</span><span class="mgo">↗</span></span>
+      </a>
+      <a class="mcard reveal" href="https://abou-elkhair-v2.surge.sh/" target="_blank" rel="noopener">
+        <span class="mthumb"><img src="assets/menus/abou-elkhair-v2.jpg" alt="منيو حاتي أبو الخير" loading="lazy" width="780" height="1040"></span>
+        <span class="mrow"><span class="mname">حاتي أبو الخير</span><span class="mgo">↗</span></span>
+      </a>
+      <a class="mcard reveal" href="https://elmanshawy-v2.surge.sh/" target="_blank" rel="noopener">
+        <span class="mthumb"><img src="assets/menus/elmanshawy-v2.jpg" alt="منيو أسماك المنشاوي بنها" loading="lazy" width="780" height="1040"></span>
+        <span class="mrow"><span class="mname">أسماك المنشاوي بنها</span><span class="mgo">↗</span></span>
+      </a>
+      <a class="mcard reveal" href="https://bellissimo-benha.surge.sh/" target="_blank" rel="noopener">
+        <span class="mthumb"><img src="assets/menus/bellissimo-benha.jpg" alt="منيو بليسيمو" loading="lazy" width="780" height="1040"></span>
+        <span class="mrow"><span class="mname">بليسيمو</span><span class="mgo">↗</span></span>
+      </a>
+      <a class="mcard reveal" href="https://ash-v2.surge.sh/" target="_blank" rel="noopener">
+        <span class="mthumb"><img src="assets/menus/ash-v2.jpg" alt="منيو اش كافيه بنها" loading="lazy" width="780" height="1040"></span>
+        <span class="mrow"><span class="mname">اش كافيه بنها</span><span class="mgo">↗</span></span>
+      </a>
+      <a class="mcard reveal" href="https://al-almen-v2.surge.sh/" target="_blank" rel="noopener">
+        <span class="mthumb"><img src="assets/menus/al-almen-v2.jpg" alt="منيو مطعم العلمين بنها" loading="lazy" width="780" height="1040"></span>
+        <span class="mrow"><span class="mname">مطعم العلمين بنها</span><span class="mgo">↗</span></span>
+      </a>
+      <a class="mcard reveal" href="https://elsharkawy-banha.surge.sh/" target="_blank" rel="noopener">
+        <span class="mthumb"><img src="assets/menus/elsharkawy-banha.jpg" alt="منيو مطعم الشرقاوي" loading="lazy" width="780" height="1040"></span>
+        <span class="mrow"><span class="mname">مطعم الشرقاوي</span><span class="mgo">↗</span></span>
+      </a>
+      </div>
+      <div class="mnav">
+        <button type="button" class="mbtn" data-mdir="-1" aria-label="السابق">→</button>
+        <span class="mhint" data-en="Drag or use the arrows">اسحب أو استخدم الأسهم</span>
+        <button type="button" class="mbtn" data-mdir="1" aria-label="التالي">←</button>
+      </div>
+    </div>
+    <p class="note reveal" data-en="Eight menus we show right now. Every one of them opens on a phone.">هذه ثمانية منيوهات نعرضها الآن. كل واحد فيهم يُفتح من الموبايل.</p>
+  </section>
+
+  <!-- 05 POS -->
+  <section class="sec" id="pos">
+    <div class="sec-head">
+      <span class="sec-num reveal">05</span>
+      <h2 class="sec-title mask" data-split-ar data-en="Point of sale">أنظمة نقاط البيع</h2>
+      <p class="sec-sub reveal" data-en="Four Windows systems on one architecture, each with its own screens, running on the counter machine without a connection.">
+        أربعة أنظمة ويندوز على معمارية واحدة، لكل نظام شاشاته، وتعمل على جهاز الكاشير دون اتصال.
+      </p>
+    </div>
+    <div class="pos-grid">
+      <article class="pos-card reveal">
+        <div class="pos-body">
+          <span class="pos-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.6 3.6h2.3l2.1 9.9a1.7 1.7 0 0 0 1.7 1.35h8.2a1.7 1.7 0 0 0 1.66-1.32L20 6.4H6.2"/><circle cx="9.6" cy="19.1" r="1.35"/><circle cx="17.3" cy="19.1" r="1.35"/></svg></span>
+          <span class="more-k">سوبر ماركت</span>
+          <h3>MarketPOS</h3>
+          <p data-en="Barcode search, shifts with an opening balance, invoice discounts, stock and expiry alerts, and sales reports.">بحث بالباركود، ورديات برأس مال، خصم على الفاتورة، تنبيهات مخزون وانتهاء صلاحية، وتقارير مبيعات.</p>
+        </div>
+      </article>
+      <article class="pos-card reveal">
+        <div class="pos-body">
+          <span class="pos-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.9" y="8.6" width="18.2" height="6.8" rx="3.4" transform="rotate(-40 12 12)"/><path d="M9.81 9.4 14.19 14.6"/></svg></span>
+          <span class="more-k">صيدلية</span>
+          <h3>PharmaPOS</h3>
+          <p data-en="Stock and price for every item, batch and expiry tracking, held invoices and supplier balances.">رصيد وسعر لكل صنف، ومتابعة التشغيلات والانتهاء، وتعليق الفواتير، وأرصدة الموردين.</p>
+        </div>
+      </article>
+      <article class="pos-card reveal">
+        <div class="pos-body">
+          <span class="pos-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v7.1a2.2 2.2 0 0 0 4.4 0V3"/><path d="M9.2 12.3V21"/><path d="M9.2 3.6v6"/><path d="M17 21v-7.9"/><path d="M17 13.1c-1.6 0-2.6-1.25-2.6-3.05C14.4 7.7 15.5 5.6 17 4c1.5 1.6 2.6 3.7 2.6 6.05 0 1.8-1 3.05-2.6 3.05z"/></svg></span>
+          <span class="more-k">مطعم</span>
+          <h3>RestoPOS</h3>
+          <p data-en="An illustrated menu by section, dine-in, takeaway and delivery orders, delivery zones and drivers, and sales reports.">منيو بالصور بالأقسام، وأوردرات صالة وبيك أواي وتوصيل، ومناطق توصيل وسائقين، وتقارير مبيعات.</p>
+        </div>
+      </article>
+      <article class="pos-card reveal">
+        <div class="pos-body">
+          <span class="pos-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.4h12v6.3a4.6 4.6 0 0 1-4.6 4.6H8.6A4.6 4.6 0 0 1 4 14.7z"/><path d="M16 10.1h1.8a2.7 2.7 0 0 1 0 5.4H16"/><path d="M7.8 3.2v2.1M11.4 3.2v2.1"/></svg></span>
+          <span class="more-k">كافيه ومطعم</span>
+          <h3>CafePOS</h3>
+          <p data-en="A table map with busy and reserved states, orders per table, shifts and reports for a café floor.">خريطة طاولات بحالات مشغول ومحجوز، وأوردرات لكل طاولة، وورديات وتقارير لأرض الكافيه.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 06 REVIEWS -->
+  <section class="sec reviews" id="reviews">
+    <div class="sec-head">
+      <span class="sec-num reveal">06</span>
+      <h2 class="sec-title mask" data-split-ar data-en="What clients say">آراء العملاء</h2>
+      <p class="sec-sub reveal" data-en="What the people we work with say.">
+        اللي بيقوله اللي بيشتغلوا معانا.
+      </p>
+    </div>
+    <div class="rev-grid">
+      <figure class="rev reveal">
+        <blockquote class="rev-q" data-en="We built the restaurant's POS system with Mohamed: orders, shifts and delivery drivers, plus the online menu that sends orders straight to the POS. The system is easy for everyday work, and whenever a problem comes up or we need something, he replies very quickly and sorts it out.">عملنا مع محمد سيستم الكاشير بتاع المطعم: الطلبات والورديات والطيارين، والمنيو الأونلاين اللي الطلبات بتوصل منه على الكاشير على طول. السيستم مريح في الشغل اليومي، ولما بتحصل أي مشكلة أو بنحتاج حاجة، بيرد علينا بسرعة جدًا ويخلصها.</blockquote>
+        <figcaption class="rev-by"><span class="rev-name" data-en="Qasr El Sham">قصر الشام</span></figcaption>
+      </figure>
+      <figure class="rev reveal">
+        <blockquote class="rev-q" data-en="Mohamed built our supermarket's POS and inventory system: sales, stock and goods movement. Work at the till is faster now and the numbers are accurate, and if any problem comes up he replies immediately and fixes it.">محمد عمل لنا سيستم الكاشير والمخزن في السوبر ماركت: البيع والمخزون وحركة البضاعة. الشغل على الكاشير بقى أسرع والحسابات مظبوطة، ولو حصلت أي مشكلة بيرد فورًا ويحلها.</blockquote>
+        <figcaption class="rev-by"><span class="rev-name" data-en="Al-Mostafa Supermarket">سوبر ماركت المصطفى</span></figcaption>
+      </figure>
+      <figure class="rev reveal">
+        <blockquote class="rev-q" data-en="Mohamed built the MEI Cosmetics website end to end: sections, offers, the blog and skincare tips. The site looks exactly like our brand, and any change or issue we raise with him, he replies quickly and sorts it out.">محمد عمل موقع MEI Cosmetics بالكامل: الأقسام والعروض والمدونة ونصائح العناية بالبشرة. الموقع طالع شبه البراند بتاعنا بالظبط، وأي تعديل أو مشكلة بنتكلمه فيها بيرد علينا بسرعة ويخلصها.</blockquote>
+        <figcaption class="rev-by"><span class="rev-name" data-en="MEI Cosmetics">MEI Cosmetics</span></figcaption>
+      </figure>
+      <figure class="rev reveal">
+        <blockquote class="rev-q" data-en="I've been running the Ehsab Qestak app in my shop for a year. We sell household goods on instalments, and before the app I used to work out instalments on paper, crossing out and starting again. Now it gives the customer the instalment and the payment schedule in seconds, and I save every transaction under the customer's name, which made the work much easier.">بقالي سنة شغال على تطبيق احسب قسطك في المحل. إحنا بنبيع أدوات منزلية بالتقسيط، وقبل التطبيق كنت بحسب الأقساط على ورق وكل شوية أشطب وأعيد. دلوقتي بيطلّع القسط وجدول السداد للزبون في ثواني، وبحفظ كل عملية باسم الزبون، وده سهّل علينا الشغل جدًا.</blockquote>
+        <figcaption class="rev-by"><span class="rev-name" data-en="Elrefaey Home Appliances">الرفاعي للأدوات المنزلية</span></figcaption>
+      </figure>
+      <figure class="rev reveal">
+        <blockquote class="rev-q" data-en="Mohamed was responsible for the network and IT support at Cairo Global. Any internet or device problem, he responded immediately and followed it up fast, and he explained what the problem was. Someone you can rely on.">محمد كان مسؤول عن الشبكة والدعم الفني عندنا في Cairo Global. أي مشكلة في النت أو الأجهزة كان بيرد عليها فورًا ويلحقها بسرعة، ويشرح المشكلة كانت إيه. شخص يعتمد عليه.</blockquote>
+        <figcaption class="rev-by"><span class="rev-name" data-en="Cairo Global">Cairo Global</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 07 CONTACT -->
+  <section class="sec contact" id="contact">
+    <div class="sec-head">
+      <span class="sec-num reveal">07</span>
+      <h2 class="sec-title mask" data-split-ar data-en="Contact">تواصل</h2>
+    </div>
+    <p class="contact-big" data-split-ar data-en="Have a product in mind?">لديك منتج في ذهنك؟</p>
+    <div class="contact-links">
+      <a href="https://wa.me/201555403974?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A3%D9%88%D9%83%D8%B1%D9%8A%D9%81%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9" target="_blank" rel="noopener" class="contact-link reveal">
+        <span class="cl-k" data-en="WhatsApp">واتساب</span>
+        <span class="cl-v"><bdi dir="ltr">+20 155 540 3974</bdi></span>
+        <i>↗</i>
+      </a>
+      <a href="mailto:Mohamedahmed1422001@gmail.com" class="contact-link reveal">
+        <span class="cl-k" data-en="Email">البريد</span>
+        <span class="cl-v"><bdi dir="ltr">Mohamedahmed1422001@gmail.com</bdi></span>
+        <i>↗</i>
+      </a>
+      <a href="https://www.instagram.com/getokriva" target="_blank" rel="noopener" class="contact-link reveal">
+        <span class="cl-k">Instagram</span>
+        <span class="cl-v"><bdi dir="ltr">@getokriva</bdi></span>
+        <i>↗</i>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61597008665541" target="_blank" rel="noopener" class="contact-link reveal">
+        <span class="cl-k">Facebook</span>
+        <span class="cl-v"><bdi dir="ltr">Okriva</bdi></span>
+        <i>↗</i>
+      </a>
+      <a href="https://github.com/Mohamed-Elrefaey" target="_blank" rel="noopener" class="contact-link reveal">
+        <span class="cl-k">GitHub</span>
+        <span class="cl-v">Mohamed-Elrefaey</span>
+        <i>↗</i>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>© <span id="year">2026</span> Okriva</span>
+  <span class="foot-mid" data-en="Banha, Egypt → working everywhere">بنها، مصر → نعمل في كل مكان</span>
+  <a href="#hero" class="to-top" aria-label="فوق"><span data-en="Back to top">للفوق</span> ↑</a>
+</footer>
+
+  <a class="wa-fab" href="https://wa.me/201555403974?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A3%D9%88%D9%83%D8%B1%D9%8A%D9%81%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.7 7.5L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.6z"/><path d="M8.7 8.4c.2-.4.5-.4.7-.4h.5c.2 0 .4 0 .5.4l.6 1.4c.1.2 0 .4-.1.6l-.5.6c-.1.2-.2.3 0 .6.3.5.7 1 1.2 1.4.5.4 1 .7 1.5.9.2.1.4 0 .5-.1l.6-.7c.2-.2.3-.2.6-.1l1.4.7c.2.1.4.2.4.4 0 .3-.1 1-.4 1.3-.3.4-1 .7-1.6.7-1.5 0-3.3-1-4.6-2.3-1.3-1.3-2.2-3-2.2-4.4 0-.6.3-1.2.6-1.6z"/></svg>
+  </a>
+
+<script src="assets/lenis.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
